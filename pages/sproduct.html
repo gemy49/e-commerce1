@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />    \
+     <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <nav>
+        <section class="header">
+            <a href="#"><img src="../assets/logo.png" alt="logo"></a>
+            <div >
+                <ul class="navbar" id="navbar">
+                    <li ><a  href="../project.html">Home</a></li>
+                    <li><a class="active" href="shop.html">Shop</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+                    <a href="#"><i id="close" class="fa-solid fa-xmark"></i></a>
+                </ul>
+            </div>
+            <div class="mobile" id="mobile">
+                <i id="bar" class="fa-solid fa-bars"></i>
+            </div>
+           </section>
+    </nav>
+ <section class="proDetails">
+    <div class="singleProImage">
+        <img src="../assets/products/f1.jpg" alt="" width="100%" class="mainimg" id="mainimg">
+        <div class="smallimg">
+            <div class="smallimgcol">
+                <img src="../assets/products/f1.jpg" alt="" width="100%" class="small-img" onclick="changeImage(this)">
+            </div>
+            <div class="smallimgcol">
+                <img src="../assets/products/f2.jpg" alt="" width="100%" class="small-img" onclick="changeImage(this)">
+            </div>
+            <div class="smallimgcol">
+                <img src="../assets/products/f3.jpg" alt="" width="100%" class="small-img" onclick="changeImage(this)">
+            </div>
+            <div class="smallimgcol">
+                <img src="../assets/products/f4.jpg" alt="" width="100%" class="small-img" onclick="changeImage(this)">
+            </div>
+            </div>
+    </div>
+    <div class="singleProInfo">
+        <h6>Home / T-Shirt </h6>
+        <h4>Men’s T-Shirt</h4>
+        <h2>$50</h2>
+        <label for="input">Quantity</label>
+        <input type="text" value="1" class="quantity">
+        <div class="size">
+            <label for="select" >Size</label>
+        <select >
+            <option >select a size</option>
+            <option value="s">S</option>
+            <option value="m">M</option>
+            <option value="l">L</option>
+            <option value="xl">XL</option>
+            <option value="xxl">XXL</option>
+
+        </select>
+        </div>
+        <button class="cartbtn"><i class="fa-solid fa-cart-shopping"></i> Add To Cart</button>
+        <h4>Description</h4>
+        <p> The Gildan Ultra Cotton T-shirt is made from a substantial 6.0 oz. per sq. yd. fabric constructed from 100% cotton, this classic fit preshrunk jersey knit provides unmatched comfort with each wear. Featuring a taped neck and shoulder, and a seamless double-needle collar, and available in a range of colors, it offers it all in the ultimate head-turning package.</p>
+    </div>
+ </section>
+ <section class="product1">
+    <h2>New Arrivals</h2>
+    <p>Summer Collection New Modern Design</p>
+    <div class="pro-container">
+        <div class="pro" id="pro">
+            <img src="../assets/products/f1.jpg" alt="">
+            <div class="des">
+                <span>adidas</span>
+                <h5>Cartoon Astronaut T-Shirts</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+        </div>
+        <div>
+            <h6>$50.00</h6>
+        </div>
+        <div class="cart">
+            <a href="#"><i class="fa-solid fa-cart-plus " id="cartIcon"></i></a>
+        </div>
+            </div>
+        </div>
+        <div class="pro">
+            <img src="../assets/products/f2.jpg" alt="">
+            <div class="des">
+                <span>adidas</span>
+                <h5>Cartoon Astronaut T-Shirts</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+        </div>
+        <div>
+            <h6>$50.00</h6>
+        </div>
+        <div class="cart">
+            <a href="#"><i class="fa-solid fa-cart-plus " id="cartIcon"></i></a>
+        </div>
+            </div>
+        </div>
+        <div class="pro">
+            <img src="../assets/products/f3.jpg" alt="">
+            <div class="des">
+                <span>adidas</span>
+                <h5>Cartoon Astronaut T-Shirts</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+        </div>
+        <div>
+            <h6>$50.00</h6>
+        </div>
+        <div class="cart">
+            <a href="#"><i class="fa-solid fa-cart-plus " id="cartIcon"></i></a>
+        </div>
+            </div>
+        </div>
+        <div class="pro">
+            <img src="../assets/products/f4.jpg" alt="" id="myname">
+            <div class="des">
+                <span>adidas</span>
+                <h5>Cartoon Astronaut T-Shirts</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+        </div>
+        <div>
+            <h6>$50.00</h6>
+        </div>
+        <div class="cart">
+            <a href="#"><i class="fa-solid fa-cart-plus " id="cartIcon"></i></a>
+        </div>
+            </div>
+        </div>
+    </div>
+  </section>
+</section>
+  <section class="newsletter">
+
+    <div class="newstext">
+        <h4>Sign Up For Newsletters</h4>
+        <p>Get E-mail updates about our latest shop and <span>special offers</span></p>
+    </div>
+    <div class="form">
+            <input type="email" placeholder="Enter your email">
+            <button type="submit">Sign Up</button>
+    </div>
+  </section>   
+  
+   <footer>
+    <div class="col1">
+        <img src="logo.png" alt="">
+        <h4>contact</h4>
+        <p><strong>Address: </strong>123 Main Street, Anytown USA</p>
+        <p><strong>phone: </strong>(123) 456-7890</p>
+        <p><strong>working hours: </strong>9Am-11Pm daily</p>
+        <h4>follow us</h4>
+        <div class="social"> 
+            <a href="https://www.facebook.com/gemy49/" target="_blank" ><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.instagram.com/mohamed.gamal1579/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+        </div>
+    <div class="col">
+        <h4>about us</h4>
+        <a href="#">about us</a>
+        <a href="#">Delivery Information</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Contact Us</a>
+    </div>
+    <div class="col">
+        <h4>my account</h4>
+        <a href="#">Sign In</a>
+        <a href="#">View Cart</a>
+        <a href="#">My Wishlist</a>
+        <a href="#">Track My Order</a>
+        <a href="#">Help</a>
+    </div>
+    <div class="col" id="pay">
+        <h4 >install our app</h4>
+        <p >from App Store or Google Play</p>
+      <div>
+        <img src="../assets/pay/play.jpg" alt="">
+        <img src="../assets/pay/app.jpg" alt="">
+      </div>
+       <div class="pay">
+        <p >secred payment gateway</p>
+        <img src="../assets/pay/pay.png" alt="">
+       </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2025, All Rights Reserved, &nbsp </p>
+        <p> Designed by <span>Gemy</span></p>
+    </div>
+   </footer>
+   <script defer src="../project.js"></script>
+</body>
+</html> 
